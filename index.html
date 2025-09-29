@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebXR Babylon.js Quest Game</title>
+    <style>
+        html, body {
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        #renderCanvas {
+            width: 100%;
+            height: 100%;
+            touch-action: none;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="renderCanvas"></canvas>
+
+    <!-- Babylon.js -->
+    <script src="https://cdn.babylonjs.com/babylon.js"></script>
+    <script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
+    <script src="https://cdn.babylonjs.com/materialsLibrary/babylonjs.materials.min.js"></script>
+    <script src="https://cdn.babylonjs.com/gui/babylon.gui.min.js"></script>
+
+    <!-- Physics Engine -->
+    <script src="https://cdn.babylonjs.com/cannon.js"></script>
+
+    <!-- WebXR Polyfill for broader compatibility -->
+    <script src="https://cdn.jsdelivr.net/npm/webxr-polyfill@latest/build/webxr-polyfill.js"></script>
+
+    <!-- Game architecture -->
+    <script src="src/entities/Entity.js"></script>
+    <script src="src/entities/Enemy.js"></script>
+    <script src="src/entities/Weapon.js"></script>
+    <script src="src/managers/EnvironmentManager.js"></script>
+    <script src="src/managers/GameManager.js"></script>
+
+    <!-- UI -->
+    <script src="src/ui/DebugMenu.js"></script>
+    <script src="src/ui/VRDebugPanel.js"></script>
+
+    <!-- Main game script -->
+    <script src="game.js"></script>
+</body>
+</html>
